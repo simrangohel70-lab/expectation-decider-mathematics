@@ -166,7 +166,9 @@ print("Final Probability:", round(result, 4))
 
 My handwritten theory notes cover all seven questions, including definitions, formulas, explanations and calculations.
 
-📥 [View / Download Theory PDF](Expectation_Decider_Theory.pdf)
+📥 **[📄 View / Open Handwritten Theory PDF](./Expectation_Decider_Theory.pdf)**
+
+
 
 ## 📈 Key Findings
 
