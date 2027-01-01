@@ -158,7 +158,9 @@ print("Final Probability:", round(result, 4))
 
 🎬 Watch my complete project walkthrough:
 
-[▶️ Click Here to Watch Project Video](PASTE_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+[▶️ Click Here to Watch Project Video] :
+
+https://drive.google.com/file/d/1DpZYnOgc-WHjVvw2tvks7-MDQpgv1h5u/view?usp=sharing
 
 *The video demonstrates the project, Python code, calculations and results.*
 
